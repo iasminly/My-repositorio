@@ -1,4 +1,4 @@
-# My Repositório
+## My Repositório
 
 Repositório criado para os exercícios práticos de Git e GitHub da Aula 06.
 
